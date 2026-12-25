@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey, I'm NancyWilsonXH42
 
-<!--
-**NancyWilsonXH42/NancyWilsonXH42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer · Writing more OCaml
 
-Here are some ideas to get you started:
+- 🔨 Building a parser for an obscure format
+- 🧪 Exploring performance
+- 📚 Learning OCaml and Dart
+- Loves coffee and yoga
+- A firm believer in good documentation
+- 🔭 Currently building a home lab setup
+- 🌱 Learning Thai and Finnish
+- 📍 Based in Raleigh, NC, USA
+- 🎯 Interested in CSS and debugging
+- R, Java & Kotlin, Swift & iOS, Python & pandas, JavaScript & React
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Always happy to talk shop._
